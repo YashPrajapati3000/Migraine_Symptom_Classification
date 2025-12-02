@@ -349,17 +349,6 @@ jupyter notebook
 \- migraine\_symptom\_classification.ipynb  
 
 
-
-4\. Model outputs and plots will be saved in:
-
-\- `/Plots/`
-
-\- `/final\_migraine\_rf\_tuned.joblib`
-
-\- `/preprocessor.joblib`
-
-
-
 ---
 
 
